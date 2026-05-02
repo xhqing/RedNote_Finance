@@ -70,15 +70,13 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/<your-username>/RedNote_Finance",
+        "git+https://github.com/xhqing/RedNote_Finance",
         "rednote-finance-mcp"
       ]
     }
   }
 }
 ```
-
-> ⚠️ 请将 `<your-username>` 替换为你的 GitHub 用户名。
 
 #### 指定分支或标签
 
@@ -89,7 +87,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/<your-username>/RedNote_Finance@v0.1.0",
+        "git+https://github.com/xhqing/RedNote_Finance@v0.1.0",
         "rednote-finance-mcp"
       ]
     }
@@ -100,14 +98,14 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 也支持分支名：
 
 ```json
-"git+https://github.com/<your-username>/RedNote_Finance@main"
+"git+https://github.com/xhqing/RedNote_Finance@main"
 ```
 
 ### 方式二：本地安装运行
 
 ```bash
 # 克隆仓库
-git clone https://github.com/<your-username>/RedNote_Finance.git
+git clone https://github.com/xhqing/RedNote_Finance.git
 cd RedNote_Finance
 
 # 安装依赖
@@ -133,7 +131,7 @@ rednote-finance-mcp
 ### 方式三：使用 uv run（无需安装）
 
 ```bash
-git clone https://github.com/<your-username>/RedNote_Finance.git
+git clone https://github.com/xhqing/RedNote_Finance.git
 cd RedNote_Finance
 uv run server.py
 ```
@@ -241,7 +239,3 @@ output/
 ## ⚠️ 免责声明
 
 本服务生成的所有金融数据和信息仅供参考，不构成任何投资建议。投资有风险，入市需谨慎。
-
-## 📄 License
-
-MIT

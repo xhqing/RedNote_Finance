@@ -4,7 +4,6 @@ version = "0.1.0"
 description = "小红书金融市场精美图文MCP服务"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
 dependencies = [
     "mcp>=1.0.0",
     "Pillow>=10.0.0",
