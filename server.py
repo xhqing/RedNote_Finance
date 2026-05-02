@@ -6,7 +6,7 @@ import sys
 from mcp.server.models import InitializationOptions
 from mcp.server import Server
 from mcp.server.stdio import stdio_server
-from mcp.types import ServerCapabilities, TextContent, Tool
+from mcp.types import ServerCapabilities, TextContent, Tool, ToolsCapability
 
 from finance_fetcher import get_finance_data
 from image_generator import generate_all_images
@@ -80,7 +80,7 @@ async def main():
             InitializationOptions(
                 server_name="rednote-finance-mcp",
                 server_version="0.1.0",
-                capabilities=ServerCapabilities(),
+                capabilities=ServerCapabilities(tools=ToolsCapability()),
             ),
         )
 
