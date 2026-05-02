@@ -53,7 +53,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
       "command": "uvx",
       "args": [
         "--from",
-        "git+https://github.com/<your-username>/RedNote_Finance",
+        "git+https://github.com/xhqing/RedNote_Finance",
         "rednote-finance-mcp"
       ]
     }
